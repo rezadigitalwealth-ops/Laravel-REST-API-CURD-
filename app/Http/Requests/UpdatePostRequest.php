@@ -25,8 +25,7 @@ class UpdatePostRequest extends FormRequest
 
         return [
             'title' => 'sometimes|required|string|max:255',
-            'description'  => "sometimes|required|string|max:255",
-            'user_id' => 'sometimes|required|exists:users,id',
+            'description'  => "sometimes|required|string|max:255"
         ];
     }
 }

@@ -22,6 +22,7 @@ class PostResource extends JsonResource
             'attributes' => [
                 'title' => $this->resource->title,
                 'description' => $this->resource->description,
+                'user_id' => $this->resource->user_id,
                 'created_at' => $this->resource->created_at,
             ]
         ];

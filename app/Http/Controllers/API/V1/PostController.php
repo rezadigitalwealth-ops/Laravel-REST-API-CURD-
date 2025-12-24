@@ -44,6 +44,7 @@ class PostController extends Controller
      */
     public function update(UpdatePostRequest $request, Post $post)
     {
+
         Gate::authorize('modify', $post);
 
         $post->update($request->validated());
@@ -56,6 +57,7 @@ class PostController extends Controller
      */
     public function destroy(Post $post)
     {
+        Gate::authorize('modify', $post);
         $post->delete();
         return response()->json([
             'success' => true,
